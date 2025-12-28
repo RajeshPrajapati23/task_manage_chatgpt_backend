@@ -1,0 +1,8 @@
+ req.file = fieldname: 'profile',
+  originalname: 'Screenshot (17).png',
+  encoding: '7bit',
+  mimetype: 'image/png',
+  destination: 'D:\\practise project\\task_mang_gpt\\backend\\uploads',
+  filename: 'Screenshot (17)-1766595624247.png',
+  path: 'D:\\practise project\\task_mang_gpt\\backend\\uploads\\Screenshot (17)-1766595624247.png',
+  size: 627729
